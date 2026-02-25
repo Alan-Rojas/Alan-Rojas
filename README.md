@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hey, I'm Alan Rojas 👋
 
-<!--
-**Alan-Rojas/Alan-Rojas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Scientist on paper, yet with a ML Engineer & SWE-Oriented heart.**
 
-Here are some ideas to get you started:
+I build data-driven systems, optimization models, and ML tools that highly impact business.
+> I'd like to emphazise that it's **super important** for me to see/understand how what I am building impacts the world, otherwise it feels useless and not worth investing time on.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔎 What I focus on:
+- Optimizing digital processes.
+- Automating Information displays (Dashboards, Performance-tracking systems, Live Apps for tools.)
+- Building AI agents for custom business-needs. 
+
+### 📌 What I am working on:
+- Learning to use Git (and consequently GitHub) on a high-level.
+- Strengthening SWE skills (algorithms, API's, backend for data-driven apps)
+- Sharpening my applied ML and Statistical skills for high-business impact.
+
+### 😃 Hobbies:
+- Chess ♟️
+- Combat Sports 🥊
+- Public Speaking 🗣️
+- Dancing 💃
+
+### 📫 Contact info:
+- [LinkedIn](https://www.linkedin.com/in/alan-rojas0/)
